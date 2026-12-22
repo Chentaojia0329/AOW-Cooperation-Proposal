@@ -9,6 +9,20 @@
 
 AOW-Cooperation Proposal 是面向 ToB 市场、销售、生态合作与战略研究团队的 Agent Skill。它将上市公司尽调、财务分析、技术咨询、产品合作匹配及商业企划整合为一套可复用的工作流程。
 
+### 实际报告案例 · Report showcase
+
+以并行科技为研究对象，展示从产品尽调、财务结构分析到谐云合作机会设计的实际报告节选。点击图片可查看原始清晰度。
+
+Selected pages from a real public-company research and cooperation proposal, illustrating product due diligence, segment performance analysis and partnership opportunity mapping.
+
+| 公司概况与产品竞争力 / Product research | 分业务盈利与单位经济性 / Segment financial analysis | 产品合作与采购机会 / Partnership opportunity map |
+|---|---|---|
+| [![Company and product research](assets/showcase/company-product-research.webp)](assets/showcase/company-product-research.webp) | [![Segment financial analysis](assets/showcase/segment-financial-analysis.webp)](assets/showcase/segment-financial-analysis.webp) | [![Partnership opportunities](assets/showcase/partnership-opportunity-matrix.webp)](assets/showcase/partnership-opportunity-matrix.webp) |
+
+图中财务分析为报告所载公开披露资料口径；合作内容属于建议方案，并非已签署协议。仅展示经授权发布的这三页节选，不包含完整内部报告。
+
+Financial analysis reflects the public disclosure sources cited in the excerpts. Partnership proposals are recommendations, not executed agreements. Only these authorized excerpts are included, not the complete internal report.
+
 ### 研究与合作流程
 
 | 模块 | 核心内容 |
@@ -67,4 +81,4 @@ Example prompt:
 
 > We provide cloud-native and AI infrastructure. Research a named listed company using primary public sources, analyze its products and finances, identify partnership opportunities, design joint solutions for higher education and manufacturing, and produce a professional Word proposal and indexed source archive.
 
-The project is a general-purpose workflow; confidential company data, actual customer research reports, account credentials and non-public source material are not included. It does not provide securities trading recommendations.
+The project is a general-purpose workflow. Only the authorized report excerpts shown above are included; complete internal research reports, confidential company data, account credentials and non-public source material are excluded. It does not provide securities trading recommendations.
