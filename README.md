@@ -30,6 +30,22 @@ AOW-Cooperation Proposal 是面向 ToB 市场、销售、生态合作与战略�
 
 报告规范：中文宋体、英文及数字 Times New Roman，正文固定21磅，标题与表格采用单倍行距；关键财务表附完整来源链接。
 
+### 可视化图件 · Visualization gallery
+
+新增完整的 [中文可视化规范](zh-CN/references/visualization-standard.md) · [English visualization standard](en/references/visualization-standard.md)。将财报与合作工作包转换为科研级图表与联合方案图，并输出高清 PNG/可编辑源文件。
+
+| 财务柱状图 / Financial bars | 经营趋势 / Operating trends |
+|---|---|
+| ![Financial bars](assets/examples/financial-bars.svg) | ![Operating trends](assets/examples/financial-trends.svg) |
+| 分产品趋势 / Product trends | 优势互补 / Complementarity |
+| ![Product trends](assets/examples/product-trends.svg) | ![Complementarity](assets/examples/complementarity.svg) |
+| 高校 / Higher education | 工业 / Manufacturing |
+| ![Higher education](assets/examples/higher-education.svg) | ![Manufacturing](assets/examples/manufacturing.svg) |
+| 交通 / Transportation | 能源 / Energy |
+| ![Transportation](assets/examples/transportation.svg) | ![Energy](assets/examples/energy.svg) |
+
+样图为匿名的风格演示，模拟数据不代表真实财报；合作方案并非已签合同。 / Illustrative, anonymized style examples; synthetic financial values and proposed, not executed, partnerships.
+
 ## English
 
 AOW-Cooperation Proposal is a reusable Agent Skill for B2B marketing, enterprise sales, partnership development and strategic research. It brings public-company research, financial analysis, technology consulting, product mapping and commercial proposal design into one workflow.

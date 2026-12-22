@@ -29,6 +29,13 @@ Map each party's products and services:
 ## 3. Industry solutions
 Cover higher education, manufacturing, transportation and energy where relevant. Tailor each to customer roles, workloads, products from both parties, workflow, deployment boundaries, deliverables, acceptance criteria, pricing and risks. Prioritize evidence-backed, low-conflict pilots.
 
+## 3.1 Research visualization (default deliverables)
+- After completing financial research, product analysis, partnership mapping and sector work packages, read references/visualization-standard.md. Convert source tables and work packages into report-ready analytical figures, not decorative illustrations.
+- Default figures: financial bar charts, aligned multi-panel trend lines, product revenue and gross-margin trends, a complementary partnership matrix, and an individual solution diagram for each sector covered. Show customer roles, both parties' contributions, joint delivery, procurement, revenue flows and acceptance criteria.
+- Use a white background, restrained blue/gray scientific-consulting palette, SimSun for Chinese and Times New Roman for English/numerals (disclose font substitutions). Separate incompatible units, align time axes, identify interim periods, preserve true baselines, and document sources/calculations. Never invent scores, revenue amounts or signed partnerships.
+- Export high-resolution PNG (recommended 4800×3000 px, 300 DPI) and an editable vector or plotting source where supported. Retain figure captions, notes and full primary filing links in Word. Inspect every figure for data accuracy, arrows, ownership, commercial boundaries, typography, overlaps and cropping.
+- Public examples must contain only authorized material; default to anonymized entities and synthetic data. Never publish internal reports, actual quotes or unpublished partnership proposals in a public repository.
+
 ## 4. Proposal and delivery
 - Produce a cover, executive summary, contents, company/product research, finance/capital, technology/growth, partnership matrix, commercial models, sector solutions, meeting and action plan, and source appendix.
 - Use professional declarative language for sourced facts. Avoid process-heavy or defensive headings. Explicitly distinguish proposed transactions, analytical inferences and uncommitted partnership plans.
